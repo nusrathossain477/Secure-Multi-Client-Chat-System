@@ -1,2 +1,2 @@
 # Bus-Service-Roue-Optimization
-Bus Service Optimization System is a Python-based application that models bus stops and routes as a graph to find efficient paths. It uses BFS, DFS, and A* algorithms, allows user input through a GUI, and visualizes the network with color mapping for better route understanding.
+A Java-based secure multi-client chat system using socket programming and multithreading. It supports real-time messaging with public, private, and group communication. Basic security is ensured through user authentication and message encryption, along with file transfer and a user-friendly GUI for interaction.
